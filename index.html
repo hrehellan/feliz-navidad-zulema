@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>¡Feliz Navidad!</title>
+<meta name="robots" content="noindex,nofollow">
+<meta property="og:type" content="website">
+<meta property="og:title" content="¡Feliz Navidad!">
+<meta property="og:description" content="Que la magia de esta noche ilumine tus sueños">
+<meta property="og:url" content="https://hrehellan.github.io/feliz-navidad-zulema/">
+<meta property="og:image" content="https://hrehellan.github.io/feliz-navidad-zulema/vista.jpg">
+<meta property="og:image:width" content="800"><meta property="og:image:height" content="800">
+<style>
+*{box-sizing:border-box}html,body{margin:0;height:100%}
+body{background:#02020f;color:#fff3d6;display:grid;place-items:center;min-height:100dvh;font:17px/1.4 "Cormorant Garamond",Georgia,serif}
+.v{position:relative;height:100dvh;max-width:100vw;aspect-ratio:9/16}
+video{width:100%;height:100%;object-fit:contain;display:block}
+button{position:absolute;inset:0;width:100%;border:0;background:#02020f55;color:inherit;font:inherit;font-size:24px;cursor:pointer;display:grid;place-content:center;justify-items:center;gap:14px}
+button svg{width:92px;height:92px;filter:drop-shadow(0 0 18px #ffc46a88)}
+button:focus-visible{outline:3px solid #ffd883;outline-offset:-6px}
+[hidden]{display:none!important}
+</style></head><body>
+<main class="v"><video id="v" src="video.mp4" poster="portada.jpg" playsinline preload="metadata" aria-label="Video navideño de flores y luces"></video>
+<button id="b" type="button"><svg viewBox="0 0 92 92" aria-hidden="true"><circle cx="46" cy="46" r="43" fill="#02020f99" stroke="#ffd883" stroke-width="2.5"/><path d="M37 28l30 18-30 18z" fill="#ffd883"/></svg><span id="t">Ver con sonido</span></button></main>
+<script>{const v=document.getElementById('v'),b=document.getElementById('b');
+b.addEventListener('click',()=>{b.hidden=true;v.controls=true;v.play().catch(()=>{b.hidden=false;v.controls=false})});
+v.addEventListener('ended',()=>{document.getElementById('t').textContent='Ver otra vez';v.controls=false;b.hidden=false})}</script>
+</body></html>
